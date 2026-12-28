@@ -1,0 +1,92 @@
+[
+    {
+        "amount": 120,
+        "date": "2026-11-03",
+        "type": "Food",
+        "tag": "Campus cafeteria lunch"
+    },
+    {
+        "amount": 1280,
+        "date": "2026-10-15",
+        "type": "Transport",
+        "tag": "Monthly transit pass"
+    },
+    {
+        "amount": 65,
+        "date": "2026-12-01",
+        "type": "Food",
+        "tag": "Convenience store coffee"
+    },
+    {
+        "amount": 450,
+        "date": "2026-10-22",
+        "type": "Education",
+        "tag": "Python reference book"
+    },
+    {
+        "amount": 320,
+        "date": "2026-11-18",
+        "type": "Entertainment",
+        "tag": "Movie ticket"
+    },
+    {
+        "amount": 850,
+        "date": "2026-10-28",
+        "type": "Utilities",
+        "tag": "Electricity bill"
+    },
+    {
+        "amount": 180,
+        "date": "2026-12-10",
+        "type": "Food",
+        "tag": "Dinner with friends"
+    },
+    {
+        "amount": 35,
+        "date": "2026-11-09",
+        "type": "Transport",
+        "tag": "Bus fare"
+    },
+    {
+        "amount": 150,
+        "date": "2026-12-14",
+        "type": "Other",
+        "tag": "Printing and stationery"
+    },
+    {
+        "amount": 299,
+        "date": "2026-11-25",
+        "type": "Utilities",
+        "tag": "Mobile data plan"
+    },
+    {
+        "amount": 540,
+        "date": "2026-12-20",
+        "type": "Entertainment",
+        "tag": "Board game cafe"
+    },
+    {
+        "amount": 95,
+        "date": "2026-10-08",
+        "type": "Food",
+        "tag": "Breakfast sandwich and tea"
+    },
+    {
+        "amount": 680,
+        "date": "2026-11-12",
+        "type": "Education",
+        "tag": "Online course materials"
+    },
+    {
+        "amount": 210,
+        "date": "2026-12-05",
+        "type": "Transport",
+        "tag": "Train ticket"
+    },
+    {
+        "amount": 260,
+        "date": "2026-12-24",
+        "type": "Food",
+        "tag": "Christmas Eve ramen"
+    }
+]
